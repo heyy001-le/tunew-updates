@@ -9,23 +9,18 @@
   <em>Kho này chỉ chứa gói cài đặt &amp; manifest cập nhật, không chứa mã nguồn hay dữ liệu tài khoản.</em>
 </p>
 
-## Tải bản mới nhất (`v1.3.0`)
+## Tải bản mới nhất (`v1.3.1`)
 
-- **Gói đầy đủ (khuyên dùng)**: [Tunew-v1.3.0-NoiBo.zip](https://github.com/heyy001-le/tunew-updates/releases/download/v1.3.0/Tunew-v1.3.0-NoiBo.zip) (`59.05 MB`) — gồm `Tunew.exe`, hướng dẫn nhanh và bộ logo/avatar.
-- **File chạy độc lập 1-click**: [Tunew.exe](https://github.com/heyy001-le/tunew-updates/releases/download/v1.3.0/Tunew.exe) (`58.88 MB`) — nhúng sẵn FFmpeg, không cần cài Python.
+- **Gói đầy đủ (khuyên dùng)**: [Tunew-v1.3.1-NoiBo.zip](https://github.com/heyy001-le/tunew-updates/releases/download/v1.3.1/Tunew-v1.3.1-NoiBo.zip) (`59.08 MB`) — gồm `Tunew.exe`, hướng dẫn nhanh và bộ logo/avatar.
+- **File chạy độc lập 1-click**: [Tunew.exe](https://github.com/heyy001-le/tunew-updates/releases/download/v1.3.1/Tunew.exe) (`58.92 MB`) — nhúng sẵn FFmpeg, không cần cài Python.
 - **Trang Releases**: https://github.com/heyy001-le/tunew-updates/releases/latest
 
-## Hướng dẫn nhanh cho nhân viên (3 bước)
-1. Tải **Tunew-v1.3.0-NoiBo.zip**, giải nén ra 1 thư mục riêng (VD: `D:\Tunew\`).
-2. Nhấn đúp **`Tunew.exe`** để mở ứng dụng *(nếu lần đầu Windows SmartScreen hiện bảng xanh → bấm **More info** → **Run anyway**)*.
-3. Chọn thư mục **Input / Output**, kéo căn video & PiP trực tiếp trên khung xem trước, lưu Project mẫu để dùng lại và bấm **Render**.
-
 ## Tự động cập nhật 1-click
-- Khi có bản phát hành mới trên kho này, **Tunew** tự động hiện thanh thông báo ở góc trên cùng.
-- Nhân viên chỉ cần bấm **`Cập nhật ngay`** — ứng dụng tự tải bản mới, tự đóng bản cũ, giữ nguyên toàn bộ Project/cài đặt và tự mở lại bản mới.
+- Ứng dụng tự kiểm tra bản mới mỗi 60 giây và bật thanh thông báo phía trên cùng chờ bạn xác nhận.
+- Bấm **`Cập nhật ngay`** — Tunew tự lưu toàn bộ lịch sử đang làm, tự tải bản mới, tự đóng bản cũ và mở lại bản mới (giữ nguyên Project & cài đặt).
 
 ## Kiểm tra toàn vẹn (SHA-256)
 ```text
-Tunew.exe                 992a947d69a88f5df1edd9ba689ab09d4f67342e112859340ffefa09f8e4d44c
-Tunew-v1.3.0-NoiBo.zip    63697ca8234dcf88c908404559a0d1c0a42da626ebd88bc13077a9e5377d2099
+Tunew.exe                 b092b5ec9271c262593cb7cca7385f10f70aff0fe91860745fdda57a3656f963
+Tunew-v1.3.1-NoiBo.zip    be5a65435baea3a02d0d697e8d5092cdb988206cfe9911d881f9252b3e62cd78
 ```
