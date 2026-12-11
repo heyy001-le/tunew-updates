@@ -12,7 +12,7 @@
 ## Tải bản mới nhất (`v1.3.1`)
 
 - **Gói đầy đủ (khuyên dùng)**: [Tunew-v1.3.1-NoiBo.zip](https://github.com/heyy001-le/tunew-updates/releases/download/v1.3.1/Tunew-v1.3.1-NoiBo.zip) (`59.08 MB`) — gồm `Tunew.exe`, hướng dẫn nhanh và bộ logo/avatar.
-- **File chạy độc lập 1-click**: [Tunew.exe](https://github.com/heyy001-le/tunew-updates/releases/download/v1.3.1/Tunew.exe) (`58.92 MB`) — nhúng sẵn FFmpeg, không cần cài Python.
+- **File chạy độc lập 1-click**: [Tunew.exe](https://github.com/heyy001-le/tunew-updates/releases/download/v1.3.1/Tunew.exe) (`58.91 MB`) — nhúng sẵn FFmpeg, không cần cài Python.
 - **Trang Releases**: https://github.com/heyy001-le/tunew-updates/releases/latest
 
 ## Tự động cập nhật 1-click
@@ -21,6 +21,6 @@
 
 ## Kiểm tra toàn vẹn (SHA-256)
 ```text
-Tunew.exe                 b092b5ec9271c262593cb7cca7385f10f70aff0fe91860745fdda57a3656f963
-Tunew-v1.3.1-NoiBo.zip    be5a65435baea3a02d0d697e8d5092cdb988206cfe9911d881f9252b3e62cd78
+Tunew.exe                 70d6145c23689d4d18a31574f140d006c4fb73f84a033580086344d1f927fc1c
+Tunew-v1.3.1-NoiBo.zip    9868031cd40f8ffc73d40c408dba40527c5173d7ec824b5332dfe3af751ac8e7
 ```
