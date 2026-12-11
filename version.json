@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.3.0: Thương hiệu & logo Tunew mới, giao diện Sáng/Tối toàn diện (Warm Editorial Alabaster & Mocha), mở sẵn 3 mục trên 1 trang, Cài đặt lưu file ở icon bánh răng, font mặc định Verdana Bold viền 5 căn giữa quang học tỷ lệ thuận chiều cao nền, phát video gốc kiểu CapCut, PiP mặc định 20% (X=10.5%, Y=80%), tắt mặc định Lưới & Thước và tự cập nhật nội bộ 1-click."
+  "release_notes": "Tunew v1.3.1: (1) Nâng cấp Nhập TXT/CSV mở cửa sổ chọn khoảng Video (Từ số -> Đến số, Từ dòng, Lặp vòng, xem trước trực tiếp); (2) Lặp Video đè (PiP) vô hạn siêu mượt không giật khung (Ping-Pong mượt / hòa tan xfade) đồng bộ cả xem trước lẫn render; (3) Tự động lưu và khôi phục toàn bộ lịch sử tiêu đề đã sửa/chèn, checkbox, trạng thái đã render, khung xem trước và lịch sử TXT/CSV kể cả khi đóng tắt tool hoặc cập nhật bản mới."
 }
