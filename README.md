@@ -21,6 +21,6 @@
 
 ## Kiểm tra toàn vẹn (SHA-256)
 ```text
-Tunew.exe                 79ddd9e6ab48ca4527decac61c138794cd32f4dc917c2807e2bdf8fc6068c852
-Tunew-v1.3.2-NoiBo.zip    0676b376ee46c52ed02e093b146a04331df6481f45c602f0ac5a15b05d0e56f1
+Tunew.exe                 b4ed3cec8b998c2591e34f0fafc52602b4afd55def28ce994d7cf67311d4ed5b
+Tunew-v1.3.2-NoiBo.zip    7a987c0275d1fc854a4cc0252e16c6aa78835e9a071b75a26908c356d1b2dcfe
 ```
