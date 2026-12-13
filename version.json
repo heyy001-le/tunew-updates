@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.3.3: (1) Nhóm kênh gập/mở (Accordion) — gom bất kỳ 5/N kênh hoặc chia lô tự động, gán Project chung, 2 ô thư mục chung riêng biệt (Raw chưa render + Output Render), quét & bật/tắt cả nhóm; (2) Bảng Canh kênh mới có cột STT nhỏ gọn, 2 nút thư mục gọn gàng, tiêu đề sắc nét; (3) Giao diện Sáng dịu mắt mặc định + công tắc Cắt khoảng lặng bên phải đồng bộ; (4) Vá toàn diện 19 lỗi độ ổn định tải/render hàng loạt."
+  "release_notes": "Tunew v1.3.4: (1) Thêm đủ 2 ô thư mục chung (Tải Raw chưa render + Xuất Render Output) ngay trong cửa sổ Dán list kênh hàng loạt, tự đồng bộ theo Nhóm đang chọn & bảo vệ trùng tên file giữa các kênh; (2) Tự tách các link bị dán dính liền trên cùng 1 dòng khi dán list kênh."
 }
