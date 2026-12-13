@@ -9,18 +9,18 @@
   <em>Kho này chỉ chứa gói cài đặt &amp; manifest cập nhật, không chứa mã nguồn hay dữ liệu tài khoản.</em>
 </p>
 
-## Tải bản mới nhất (`v1.3.1`)
+## Tải nhanh 1-click (`v1.3.2`)
 
-- **Gói đầy đủ (khuyên dùng)**: [Tunew-v1.3.1-NoiBo.zip](https://github.com/heyy001-le/tunew-updates/releases/download/v1.3.1/Tunew-v1.3.1-NoiBo.zip) (`59.08 MB`) — gồm `Tunew.exe`, hướng dẫn nhanh và bộ logo/avatar.
-- **File chạy độc lập 1-click**: [Tunew.exe](https://github.com/heyy001-le/tunew-updates/releases/download/v1.3.1/Tunew.exe) (`58.91 MB`) — nhúng sẵn FFmpeg, không cần cài Python.
+- **Tải trực tiếp `Tunew.exe` (luôn là bản mới nhất)**: https://github.com/heyy001-le/tunew-updates/releases/latest/download/Tunew.exe (`85.52 MB` — nhúng sẵn FFmpeg + Silero VAD AI offline, mở chạy ngay không cần cài đặt).
+- **Gói đầy đủ kèm hướng dẫn (`Tunew-v1.3.2-NoiBo.zip`)**: https://github.com/heyy001-le/tunew-updates/releases/download/v1.3.2/Tunew-v1.3.2-NoiBo.zip (`85.59 MB`).
 - **Trang Releases**: https://github.com/heyy001-le/tunew-updates/releases/latest
 
 ## Tự động cập nhật 1-click
-- Ứng dụng tự kiểm tra bản mới mỗi 60 giây và bật thanh thông báo phía trên cùng chờ bạn xác nhận.
-- Bấm **`Cập nhật ngay`** — Tunew tự lưu toàn bộ lịch sử đang làm, tự tải bản mới, tự đóng bản cũ và mở lại bản mới (giữ nguyên Project & cài đặt).
+- Ứng dụng tự kiểm tra bản mới ngầm và hiện thanh thông báo màu vàng phía trên cùng trong lúc bạn vẫn làm việc bình thường.
+- Bấm **`Cập nhật ngay`** — Tunew tự lưu lịch sử đang làm, tự tải bản mới có thanh tiến trình, tự đóng bản cũ và mở lại bản mới.
 
 ## Kiểm tra toàn vẹn (SHA-256)
 ```text
-Tunew.exe                 70d6145c23689d4d18a31574f140d006c4fb73f84a033580086344d1f927fc1c
-Tunew-v1.3.1-NoiBo.zip    9868031cd40f8ffc73d40c408dba40527c5173d7ec824b5332dfe3af751ac8e7
+Tunew.exe                 79ddd9e6ab48ca4527decac61c138794cd32f4dc917c2807e2bdf8fc6068c852
+Tunew-v1.3.2-NoiBo.zip    0676b376ee46c52ed02e093b146a04331df6481f45c602f0ac5a15b05d0e56f1
 ```
