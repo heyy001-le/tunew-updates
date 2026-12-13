@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.3.2: (1) Giao diện Bento 2×2 cân xứng, thiết kế lại Khung & Text khoa học thoáng rộng; (2) Video đè (PiP) thêm khung Tròn 1:1 + cửa sổ Căn ảnh kéo/zoom khớp 1:1 khi Render; (3) Nâng cấp 3 bộ lọc giọng chuẩn CapCut (Pitch + Formant + EQ + Không gian) kèm công tắc gạt bật/tắt; (4) Tách Cắt khoảng lặng 3 mức (Silero VAD v6 offline, mặc định tắt); (5) Đưa nút Render xuống thanh hàng đợi cùng dòng với 4 chip màu trạng thái (video · xong · chạy · chờ); (6) Banner cập nhật tự kiểm tra liên tục không làm gián đoạn tool đang chạy."
+  "release_notes": "Tunew v1.3.3: (1) Nhóm kênh gập/mở (Accordion) — gom bất kỳ 5/N kênh hoặc chia lô tự động, gán Project chung, 2 ô thư mục chung riêng biệt (Raw chưa render + Output Render), quét & bật/tắt cả nhóm; (2) Bảng Canh kênh mới có cột STT nhỏ gọn, 2 nút thư mục gọn gàng, tiêu đề sắc nét; (3) Giao diện Sáng dịu mắt mặc định + công tắc Cắt khoảng lặng bên phải đồng bộ; (4) Vá toàn diện 19 lỗi độ ổn định tải/render hàng loạt."
 }
