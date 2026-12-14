@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.6.4",
+  "version": "1.6.5",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.6.4 (Hoàn thiện Tab 3 Auto Đăng): Fix menu nút ⋯ không còn bị che mép, đổi tên nút lõi ngoài thành 'Trình duyệt' dễ hiểu, đặt mặc định 'Khung giờ cố định hằng ngày' (07:00, 11:00, 17:00, 19:00, 21:00, 23:00) + Cách Page 5p + tự điền sẵn ngày bắt đầu, và bổ sung nhập Comment thủ công (hỗ trợ Spintax + Lưu thành kịch bản dùng lại + nút + Kịch bản mở nhanh)."
+  "release_notes": "Tunew v1.6.5 (Cửa sổ ứng dụng Windows gốc — Không còn hiện Microsoft Edge): Chuyển giao diện sang cửa sổ desktop WebView2 native thuộc trực tiếp tiến trình Tunew.exe + gán AppUserModelID và icon Tunew chuẩn, chuột phải Taskbar hiển thị đúng 'Tunew' và ghim thẳng Tunew.exe vào thanh tác vụ, lưu bền cài đặt cục bộ & tự đóng sạch khi cập nhật 1-click."
 }
