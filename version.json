@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.4.0: (1) Nâng cấp Cài đặt chung thành 3 tab (Cơ bản & Lưu file · Cookie & MXH · Trình duyệt & Proxy), hỗ trợ dán Cookie riêng từng nền tảng (YouTube, TikTok, Facebook, Instagram, X, Threads, Douyin, Xiaohongshu, Kuaishou, Bilibili) ở mọi định dạng Header/JSON/cookies.txt kèm nút Kiểm tra (Check); (2) Chỉ bỏ qua video Hội viên trả phí — KHÔNG lọc bỏ video cần Cookie, giới hạn 18+, Riêng tư và Bị ẩn để tải đầy đủ khi đã nạp Cookie."
+  "release_notes": "Tunew v1.4.1: Bỏ qua triệt để cả video Hội viên và video Riêng tư (private / [Private video]) trên cả 4 lớp quét-dò-tải và tự dọn sạch lỗi cũ; vẫn giữ nguyên video cần Cookie, 18+ và Bị ẩn để tải đầy đủ khi đã nạp Cookie."
 }
