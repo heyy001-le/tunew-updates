@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.5.0 — Bản Tối Ưu Tốc Độ Tối Đa (6 nâng cấp toàn diện): (1) Quét kênh YouTube qua Atom/RSS XML siêu tốc (~0.43s/kênh, nhanh gấp ~27–100× khi canh 100+ kênh, 0 dính 429); (2) Render FFmpeg tăng tốc ~2.7× mỗi luồng nhờ GPU decode CUDA + nền mờ 1/4 độ phân giải + bỏ alpha thừa cho PiP vuông; (3) Tách riêng hồ Quét 12 luồng và hồ Tải 12 luồng không chặn nhau; (4) Tải yt-dlp đa mảnh (6 mảnh song song, chunk 10MB, trần 1080p Full HD, curl_cffi Chrome 136 TLS, cache Cookie Firefox 10 phút); (5) Mở khóa đủ 8 phiên NVENC RTX & cân bằng luồng CPU chống tranh chấp; (6) Cắt bỏ chuỗi Cookie khỏi gói poll 2s và chống vẽ lại DOM thừa cho danh sách 100+ kênh."
+  "release_notes": "Tunew v1.5.1: Thiết kế lại Tab Cài đặt Cookie & API thành 1 trang cuộn liền mạch chứa đầy đủ 10 nền tảng (Facebook, YouTube, Twitter/X, Instagram, Threads, Xiaohongshu, TikTok, Douyin, Kuaishou, Bilibili) kèm thanh cuộn tự động nhảy mục tương ứng ở cột trái (Scroll-Spy); gọn tối đa: X/IG/Threads/Xiaohongshu/TikTok/Douyin/Kuaishou/Bilibili chỉ hiện ô Cookie + Check, riêng Facebook thêm ô Token và YouTube thêm API Key."
 }
