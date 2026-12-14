@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.5.5",
+  "version": "1.5.6",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.5.5: Bỏ nút Cookie & API thừa trên thanh công cụ Canh kênh — Cookie & API chỉ hiển thị gọn duy nhất bên trong Cài đặt."
+  "release_notes": "Tunew v1.5.6: Chuyển nút Xóa tất cả (Hàng đợi) cùng toàn bộ cụm nút thao tác hàng loạt (Chạy lại · Ẩn khỏi bảng · Xóa đã chọn · Bỏ chọn / thao tác kênh) về thẳng bên trái sát ô tích để bấm nhanh không phải kéo chuột sang mép phải."
 }
