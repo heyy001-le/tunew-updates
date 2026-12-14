@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.5.6",
+  "version": "1.5.7",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.5.6: Chuyển nút Xóa tất cả (Hàng đợi) cùng toàn bộ cụm nút thao tác hàng loạt (Chạy lại · Ẩn khỏi bảng · Xóa đã chọn · Bỏ chọn / thao tác kênh) về thẳng bên trái sát ô tích để bấm nhanh không phải kéo chuột sang mép phải."
+  "release_notes": "Tunew v1.5.7: Ép chuẩn giao diện Sáng mặc định trên mọi máy (kể cả máy cũ từng lưu theme tối tự động hoặc mở Project cũ lưu nền tối); vẫn nhớ đầy đủ khi người dùng tự bấm chuyển sang Tối."
 }
