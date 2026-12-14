@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.6.5",
+  "version": "1.6.6",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.6.5 (Cửa sổ ứng dụng Windows gốc — Không còn hiện Microsoft Edge): Chuyển giao diện sang cửa sổ desktop WebView2 native thuộc trực tiếp tiến trình Tunew.exe + gán AppUserModelID và icon Tunew chuẩn, chuột phải Taskbar hiển thị đúng 'Tunew' và ghim thẳng Tunew.exe vào thanh tác vụ, lưu bền cài đặt cục bộ & tự đóng sạch khi cập nhật 1-click."
+  "release_notes": "Tunew v1.6.6 (Fix mở ShardBrowser Antidetect + Full Icon SVG toàn app + Gemini 4 Hydrogen Medium): Fix triệt để lỗi 'charmap' (\\u2192) khiến không mở được trình duyệt Antidetect trên Windows, đồng bộ bộ icon SVG thương hiệu & nét mảnh khắp 3 Tab + tất cả Modal (11 logo MXH + 4 logo AI, xóa sạch emoji cũ), thêm dropdown chọn Model AI mặc định Gemini 4 Hydrogen (Medium) chuẩn API thinkingConfig, đổi nút Cài đặt thành icon bánh răng gọn gàng và tách riêng dòng [Tất cả | FB | IG] + Nhóm & Tri thức."
 }
