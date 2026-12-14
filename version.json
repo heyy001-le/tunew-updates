@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.5.4",
+  "version": "1.5.5",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.5.4: Đưa lại nhãn phiên bản (v1.5.4) ngay cạnh logo Tunew góc trên trái (hiển thị rõ cả khi mở rộng lẫn khi thu gọn thanh bên) và cập nhật tiêu đề cửa sổ kèm tên phiên bản."
+  "release_notes": "Tunew v1.5.5: Bỏ nút Cookie & API thừa trên thanh công cụ Canh kênh — Cookie & API chỉ hiển thị gọn duy nhất bên trong Cài đặt."
 }
