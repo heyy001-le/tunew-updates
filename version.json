@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.6.2 (Nâng cấp trọn bộ Tab 3 Auto Đăng 1A+2A+3A): Modal Thêm tài khoản 1 cột 3 tab (Thủ công Token+Cookie+Mở+Check+Tự tách chuỗi | Tự động ShardBrowser/Chrome/Firefox+tự bắt Cookie | Nhập nhiều TXT/Quét trình duyệt máy + Proxy Test), Đặt lịch 3 chế độ Accordion (Theo ngày · Giãn cách giờ · Khung giờ cố định + Múi giờ + Cách Page + Ảnh thu nhỏ), và Trình chỉnh sửa văn bản · Dịch thuật · AI viết lại (Tiêu đề/Mô tả/Thẻ # + xem trước 2 cột Gốc⇄Mới + Mẫu đã lưu)."
+  "release_notes": "Tunew v1.6.3 (Tab 3 Auto Đăng — Trung Tâm Điều Phối 1 Thanh): Tinh gọn 4 tầng nút về 1 thanh điều phối duy nhất + bộ icon SVG chuẩn thương hiệu (Facebook, Instagram, Meta), lọc nền tảng [Tất cả | FB | IG] ngay cạnh Nhóm Fanpage, gom chọn Folder/Tab 1 vào popover, đưa Auto Cmt vào Đặt lịch, thao tác dòng chỉ hiện khi hover/chọn và tối ưu Sáng/Tối sắc nét."
 }
