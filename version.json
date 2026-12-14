@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tunew v1.5.2: Tinh gọn Cài đặt chung còn đúng 2 tab sạch gọn (Cơ bản · Cookie & API): bỏ 2 ô Thư mục Input/Output trùng lặp, bỏ hẳn Tab thứ 3 (gom Proxy / Trình duyệt dự phòng / Lọc Livestream vào 1 dòng mở rộng tùy chọn đóng gọn ở đáy Tab Cơ bản)."
+  "release_notes": "Tunew v1.5.3: Tối ưu tối đa không gian Canh kênh — bỏ thanh Topbar 48px, gộp Logo & nút thu gọn kiểu ChatGPT lên góc trên trái, dời Cài đặt & Sáng/Tối xuống góc dưới trái, thêm thanh kéo chỉnh tỷ lệ Kênh canh / Hàng đợi tự do (mặc định 75/25, nháy đúp về mặc định, tự nhớ vị trí) và nút Thu gọn Hàng đợi thành dải mỏng 38px."
 }
