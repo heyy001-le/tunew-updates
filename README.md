@@ -9,10 +9,10 @@
   <em>Kho này chỉ chứa gói cài đặt &amp; manifest cập nhật, không chứa mã nguồn hay dữ liệu tài khoản.</em>
 </p>
 
-## Tải nhanh 1-click (`v1.9.9`)
+## Tải nhanh 1-click (`v1.9.10`)
 
 - **Tải trực tiếp `Tunew.exe` (luôn là bản mới nhất)**: https://github.com/heyy001-le/tunew-updates/releases/latest/download/Tunew.exe (`136.90 MB` — cửa sổ Windows gốc WebView2 + nhúng sẵn FFmpeg + Silero VAD AI offline + curl_cffi HTTP/2 Turbo + ShardBrowser Antidetect, mở chạy ngay không cần cài đặt).
-- **Gói đầy đủ kèm hướng dẫn (`Tunew-v1.9.9-NoiBo.zip`)**: https://github.com/heyy001-le/tunew-updates/releases/download/v1.9.9/Tunew-v1.9.9-NoiBo.zip (`137.35 MB`).
+- **Gói đầy đủ kèm hướng dẫn (`Tunew-v1.9.10-NoiBo.zip`)**: https://github.com/heyy001-le/tunew-updates/releases/download/v1.9.10/Tunew-v1.9.10-NoiBo.zip (`137.35 MB`).
 - **Trang Releases**: https://github.com/heyy001-le/tunew-updates/releases/latest
 
 ## Tự động cập nhật 1-click
@@ -21,6 +21,6 @@
 
 ## Kiểm tra toàn vẹn (SHA-256)
 ```text
-Tunew.exe                 30c78e5d68ee580d0ffd9594d052800fbc1c7eb9caea31ec9474b817fe8d77be
-Tunew-v1.9.9-NoiBo.zip    b08c48c25222a6aa5e3be7b74bafbd1a378e7832a4e9b97927598dca05760e21
+Tunew.exe                 1f76d5b5515c9a72f42cddfb9d02d4f406cc39dc57ece82f39e856b1740357cd
+Tunew-v1.9.10-NoiBo.zip    f4b29d39d3ec6f35737fcf87908c200e40592846315095178e8a6a57f9acb7de
 ```
