@@ -1,3 +1,8 @@
 {
-  "version": "1.9.15"
+  "app_name": "Tunew",
+  "version": "1.9.16",
+  "github_repo": "heyy001-le/tunew-updates",
+  "channel": "stable",
+  "auto_update": true,
+  "release_notes": "Khôi phục cấu hình github_repo và mặc định nguồn cập nhật để tất cả máy tự nhận banner 1-click."
 }
