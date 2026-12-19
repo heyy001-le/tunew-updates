@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.16",
+  "version": "1.9.17",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Khôi phục cấu hình github_repo và mặc định nguồn cập nhật để tất cả máy tự nhận banner 1-click."
+  "release_notes": "Tab Quản Lý Via toàn diện (P0-P3: Extension 1-Click, Check Live, 2FA TOTP, Tags, Kho Proxy, Độ mới Cookie, Mở xếp lưới/FP/Dọn cache, Thùng rác & Backup AES-256-GCM, Đa lõi Antidetect, Lịch bảo trì, Cảnh báo Telegram/Webhook, Đồng bộ cửa sổ, Local REST API/MCP), nhận diện & tự copy proxy Chrome hệ thống, Bulk Reels 3 bước + Ngôn ngữ video, An toàn chống mất dữ liệu & Kênh canh 1N|30N."
 }
