@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.18",
+  "version": "1.9.19",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Nâng cấp hộp thoại Thêm tài khoản lớn hơn ~1.75x (1060px), bảng kẻ ô Excel 8 cột cho Chrome hệ thống, cột & bộ lọc Via (Live / Die / CP / Hết CK) và cột số lượng Fanpage (đã quét ✓ hoặc lịch sử Meta Business Suite ~N)."
+  "release_notes": "Vá dứt điểm lỗi WebView2 đốt 60–95% CPU/GPU gây đơ lag máy: gỡ lớp SVG Gaussian blur 60fps trên logo sidebar, thay toàn bộ 4 hiệu ứng chấm nhấp nháy vô hạn bằng viền sáng tĩnh 0% CPU, và tự tạm dừng animation/poll khi ẩn hoặc thu nhỏ cửa sổ."
 }
