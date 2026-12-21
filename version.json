@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.17",
+  "version": "1.9.18",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tab Quản Lý Via toàn diện (P0-P3: Extension 1-Click, Check Live, 2FA TOTP, Tags, Kho Proxy, Độ mới Cookie, Mở xếp lưới/FP/Dọn cache, Thùng rác & Backup AES-256-GCM, Đa lõi Antidetect, Lịch bảo trì, Cảnh báo Telegram/Webhook, Đồng bộ cửa sổ, Local REST API/MCP), nhận diện & tự copy proxy Chrome hệ thống, Bulk Reels 3 bước + Ngôn ngữ video, An toàn chống mất dữ liệu & Kênh canh 1N|30N."
+  "release_notes": "Nâng cấp hộp thoại Thêm tài khoản lớn hơn ~1.75x (1060px), bảng kẻ ô Excel 8 cột cho Chrome hệ thống, cột & bộ lọc Via (Live / Die / CP / Hết CK) và cột số lượng Fanpage (đã quét ✓ hoặc lịch sử Meta Business Suite ~N)."
 }
