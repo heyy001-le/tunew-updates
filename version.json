@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.32",
+  "version": "1.9.33",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Chuyển giới hạn độ dài video trong Thiết lập Kịch bản Auto Đăng sang đơn vị phút (mặc định 0–3 phút, hỗ trợ số lẻ như 0.5 / 1.5 phút và 0 = không giới hạn, tối đa 240 phút), kèm bộ nâng cấp Kịch bản 1→N Fanpage, Kho Ngách & Combo Hashtag dán từ Google Sheet, công tắc Via dự phòng mặc định tắt, và vá lỗi treo Not Responding khi đóng tool."
+  "release_notes": "Tự động lên lịch Auto Đăng: thêm tùy chọn Bỏ qua (mặc định) khi thiếu nguồn (Cung < Min), đặt mặc định Dư chờ, xếp cũ → mới (FIFO) khi dư nguồn (Cung > Max), thêm mục Mẫu kịch bản đã lưu (lưu/nạp Khung A 1 chạm + Lưu kịch bản tắt sẵn), và đưa tab Chrome hệ thống lên đầu mặc định khi mở Nhập nhiều / Chrome máy."
 }
