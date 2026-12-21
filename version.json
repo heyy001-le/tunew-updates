@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.36",
+  "version": "1.9.37",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tối ưu toàn diện máy nội bộ & khách hàng (0 bước cài tay cho lõi trình duyệt & Extension): tự cài ngầm Chromium 159 và giải nén Extension 1-Click khi mở app; nâng cấp nút Bật kết nối Chrome (tự copy link, nhận diện Chrome/Edge cũ <144, tự theo dõi & tự quét lại Page ngay khi tích bật); bỏ giới hạn 15 hồ sơ khi quét cột Fanpage; và vá 17 lỗi kiểm toán chuyên sâu (xóa hàng loạt Hàng đợi, tự ghép mật khẩu Proxy, khóa chống đụng luồng CDP đa luồng, giữ nguyên cache Fanpage khi quét Via, giữ chế độ Hashtag khi áp mẫu hàng loạt)."
+  "release_notes": "Vá triệt để lỗi Via có Fanpage nhưng hiện 0 Trang và báo sai Chờ login trên máy khách: đọc cookie chuẩn theo từng StoragePartition của Chrome 144+ (Network.getCookies -> Storage.getCookies), sửa lỗi cạn ngân sách duyệt script JSON Relay, hỗ trợ đầy đủ Via đang chuyển tư cách Trang (i_user/ACCOUNT_ID) khi quét cả trong tab lẫn HTTP, sửa bóc thẻ Fanpage Facebook Comet (tránh dừng sớm ở hàng nút + tự phân giải link vanity + lọc bỏ Trang đã vô hiệu hóa), không hạ sai trạng thái Chờ login khi Chrome đang khóa tệp Cookies, và thêm cache-buster kiểm tra bản cập nhật tức thì."
 }
