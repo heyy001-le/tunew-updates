@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.33",
+  "version": "1.9.34",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tự động lên lịch Auto Đăng: thêm tùy chọn Bỏ qua (mặc định) khi thiếu nguồn (Cung < Min), đặt mặc định Dư chờ, xếp cũ → mới (FIFO) khi dư nguồn (Cung > Max), thêm mục Mẫu kịch bản đã lưu (lưu/nạp Khung A 1 chạm + Lưu kịch bản tắt sẵn), và đưa tab Chrome hệ thống lên đầu mặc định khi mở Nhập nhiều / Chrome máy."
+  "release_notes": "Gom gọn 4 ô KPI Tự động lên lịch (xóa dòng mô tả dài thứ 3, chữ sắc gọn 2 dòng); vá lỗi quét Chrome hệ thống bị Edge tắt Remote Debugging chặn ngang lô Chrome + tăng tốc Cookie HTTP nhanh; ẩn gọn thanh Bridge 1-Click mặc định; mở Tự động lên lịch đầu tiên khi vào tab Auto Đăng; và bổ sung kiểm tra Proxy IPv6/Auth chuẩn xác."
 }
