@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.37",
+  "version": "1.9.38",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Vá triệt để lỗi Via có Fanpage nhưng hiện 0 Trang và báo sai Chờ login trên máy khách: đọc cookie chuẩn theo từng StoragePartition của Chrome 144+ (Network.getCookies -> Storage.getCookies), sửa lỗi cạn ngân sách duyệt script JSON Relay, hỗ trợ đầy đủ Via đang chuyển tư cách Trang (i_user/ACCOUNT_ID) khi quét cả trong tab lẫn HTTP, sửa bóc thẻ Fanpage Facebook Comet (tránh dừng sớm ở hàng nút + tự phân giải link vanity + lọc bỏ Trang đã vô hiệu hóa), không hạ sai trạng thái Chờ login khi Chrome đang khóa tệp Cookies, và thêm cache-buster kiểm tra bản cập nhật tức thì."
+  "release_notes": "Nâng cấp dứt điểm luồng bật kết nối Chrome trên máy khách & nội bộ: mở thẳng hồ sơ Chrome gần nhất (bỏ qua màn hình chọn 200+ profile), tự đưa cửa sổ Chrome lên trên cùng khi chờ bấm Cho phép / Allow, hiện sẵn thanh cảnh báo + hướng dẫn 3 bước song ngữ (Allow remote debugging / Cho phép gỡ lỗi từ xa) kèm phiên bản Chrome thực tế và lối tắt Extension 1-Click ngay ngoài màn hình chính Auto Đăng lẫn bảng Chrome hệ thống."
 }
