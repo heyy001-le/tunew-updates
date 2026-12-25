@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.38",
+  "version": "1.9.39",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Nâng cấp dứt điểm luồng bật kết nối Chrome trên máy khách & nội bộ: mở thẳng hồ sơ Chrome gần nhất (bỏ qua màn hình chọn 200+ profile), tự đưa cửa sổ Chrome lên trên cùng khi chờ bấm Cho phép / Allow, hiện sẵn thanh cảnh báo + hướng dẫn 3 bước song ngữ (Allow remote debugging / Cho phép gỡ lỗi từ xa) kèm phiên bản Chrome thực tế và lối tắt Extension 1-Click ngay ngoài màn hình chính Auto Đăng lẫn bảng Chrome hệ thống."
+  "release_notes": "Ra mắt Tab #4 độc lập Kho nội dung (Thư viện nội dung chuẩn Meta Business Suite gom đa Dự án / đa Fanpage: 6 tab trạng thái, đối chiếu 2 chiều Đã lên lịch & Đã đăng với Facebook, cập nhật View Realtime + SSE + tốc độ view/giờ + Sparkline + cảnh báo Viral, theo dõi RPM & Doanh thu [Meta]/[Est] kèm xếp hạng Kênh nguồn Canh Kênh, chế độ Lịch 14N & Ngăn chi tiết xem trước). Nâng cấp Tự động lên lịch: mặc định bật Realtime render xong lên lịch ngay (kèm nút bật/tắt 1-click trong menu chuột phải), mặc định mô tả gọn {title} + {hashtags}, và vá triệt để gom 20+ kịch bản cùng khung giờ + hàng chạy nối tiếp tự động."
 }
