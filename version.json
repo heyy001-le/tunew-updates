@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.39",
+  "version": "1.9.40",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Ra mắt Tab #4 độc lập Kho nội dung (Thư viện nội dung chuẩn Meta Business Suite gom đa Dự án / đa Fanpage: 6 tab trạng thái, đối chiếu 2 chiều Đã lên lịch & Đã đăng với Facebook, cập nhật View Realtime + SSE + tốc độ view/giờ + Sparkline + cảnh báo Viral, theo dõi RPM & Doanh thu [Meta]/[Est] kèm xếp hạng Kênh nguồn Canh Kênh, chế độ Lịch 14N & Ngăn chi tiết xem trước). Nâng cấp Tự động lên lịch: mặc định bật Realtime render xong lên lịch ngay (kèm nút bật/tắt 1-click trong menu chuột phải), mặc định mô tả gọn {title} + {hashtags}, và vá triệt để gom 20+ kịch bản cùng khung giờ + hàng chạy nối tiếp tự động."
+  "release_notes": "Tinh gọn giao diện Tự động lên lịch: bỏ tab thừa Mẫu kịch bản trên thanh công cụ, đổi 4 nút gọn sắc nét (Tự chạy · Xem trước 7D · Chạy ngay · Tạo kịch bản), đồng bộ chính xác 1:1 tốc độ video/ngày (vid/N) giữa Canh Kênh và Tự động lên lịch (hết báo nhầm Thiếu nguồn), và nâng cấp Tab #4 Kho nội dung hiển thị trực tiếp lý do lỗi tải lên + nhật ký upload trong ngăn Soi kèm nút 1-click Dọn bài lỗi."
 }
