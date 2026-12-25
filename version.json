@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.41",
+  "version": "1.9.42",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Vá triệt để lỗi Target page, context or browser has been closed khi tải hàng loạt (Bulk Reels) chạy nhiều luồng: tự mở lại tab mới khi chỉ tab đóng, tự khởi động lại Chrome 1 lần ở chế độ ổn định (lean=False + --disable-dev-shm-usage) và tự hạ xuống đăng từng bài nhẹ RAM nếu Bulk sập trình duyệt, khóa chống đăng trùng sau khi bấm gửi (confirm_pending), ngắt chống chết dây chuyền (giữ nguyên các bài chưa chạy ở trạng thái Chờ chạy, cập nhật đúng tổng tiến độ và không phạt oan Circuit Breaker Via), ghi rõ chẩn đoán bước lỗi + mã thoát + RAM trống vào nhật ký, tăng ngưỡng bảo vệ RAM động (>=2.2GB) khi mở >=3 luồng Bulk, gỡ xung đột Realtime với luật Thiếu: Nghỉ, và sửa 4 lỗi hiển thị thực chiến trên màn hình 1366x768 (cột Tên Fanpage trong Quản lý Via, nút Bắt Đầu Ngay, pill Hashtag và nền hộp thoại Cài đặt RPM)."
+  "release_notes": "Gọn nhãn nút Tự chạy trong Tự động lên lịch: khi đang bật Lên lịch ngay sau khi render (Realtime) chỉ hiển thị gọn '● Tự chạy' (không còn nối thêm '· 06:30' gây hiểu nhầm chờ đến giờ, vẫn hiển thị giờ quét dự phòng khi rê chuột; chỉ hiện '● Tự chạy · HH:MM' khi dùng chế độ Chờ theo giờ)."
 }
