@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.40",
+  "version": "1.9.41",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tinh gọn giao diện Tự động lên lịch: bỏ tab thừa Mẫu kịch bản trên thanh công cụ, đổi 4 nút gọn sắc nét (Tự chạy · Xem trước 7D · Chạy ngay · Tạo kịch bản), đồng bộ chính xác 1:1 tốc độ video/ngày (vid/N) giữa Canh Kênh và Tự động lên lịch (hết báo nhầm Thiếu nguồn), và nâng cấp Tab #4 Kho nội dung hiển thị trực tiếp lý do lỗi tải lên + nhật ký upload trong ngăn Soi kèm nút 1-click Dọn bài lỗi."
+  "release_notes": "Vá triệt để lỗi Target page, context or browser has been closed khi tải hàng loạt (Bulk Reels) chạy nhiều luồng: tự mở lại tab mới khi chỉ tab đóng, tự khởi động lại Chrome 1 lần ở chế độ ổn định (lean=False + --disable-dev-shm-usage) và tự hạ xuống đăng từng bài nhẹ RAM nếu Bulk sập trình duyệt, khóa chống đăng trùng sau khi bấm gửi (confirm_pending), ngắt chống chết dây chuyền (giữ nguyên các bài chưa chạy ở trạng thái Chờ chạy, cập nhật đúng tổng tiến độ và không phạt oan Circuit Breaker Via), ghi rõ chẩn đoán bước lỗi + mã thoát + RAM trống vào nhật ký, tăng ngưỡng bảo vệ RAM động (>=2.2GB) khi mở >=3 luồng Bulk, gỡ xung đột Realtime với luật Thiếu: Nghỉ, và sửa 4 lỗi hiển thị thực chiến trên màn hình 1366x768 (cột Tên Fanpage trong Quản lý Via, nút Bắt Đầu Ngay, pill Hashtag và nền hộp thoại Cài đặt RPM)."
 }
