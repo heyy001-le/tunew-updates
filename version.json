@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.45",
+  "version": "1.9.46",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Gỡ bỏ toàn bộ ràng buộc IP/Proxy/WebRTC/Chống spam rườm rà trong Cài đặt — để Via chạy tự do theo đúng IP/Proxy riêng của từng Via: (1) bỏ hẳn WebRTC, Bắt buộc proxy, Chặn trùng IP song song, Ép múi giờ IP, Chặn DNS, Làm nóng Via, Hạn mức Via/Page, Lặp text & Giờ nghỉ khỏi giao diện Cài đặt, (2) tinh gọn mục An toàn cơ bản chỉ giữ lại 4 ô cần thiết (Nghỉ bài min/max, Ngắt sau N lỗi, RAM trống tối thiểu) + Health Check/Pre-flight, và (3) tự động mở khóa 1 lần toàn bộ ràng buộc cũ trên các máy nâng cấp từ bản trước."
+  "release_notes": "Tự động kiểm tra theo thời gian thực để đẩy ngay lên lịch Meta toàn bộ video chờ có giờ hẹn tương lai (>= hiện tại + 20 phút) — kể cả các bài đã xếp từ phiên cũ trước v1.9.43 (tự bỏ qua các bài quá giờ và giữ nguyên bài xếp tay man_*), đồng thời bỏ qua dấu last_run_at của các lượt chạy trống cũ trong lưới vét Realtime 90s để tự gắp luôn video mới render sáng nay."
 }
