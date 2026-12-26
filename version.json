@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.51",
+  "version": "1.9.52",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Tách biệt rạch ròi Via đã đăng nhập đang hoạt động (chấm xanh) vs Via chưa đăng nhập / hết phiên (chấm cam + nhãn 'Chưa login' + bộ lọc riêng ở cả Quản lý Via và Auto Đăng), vá lỗi check Cookie nhận nhầm trang '<title>Lỗi</title>' thành Live xanh, tự nạp lại Cookie mới nhất 1 lần khi trình duyệt bị đăng xuất, sửa Kho nội dung không còn hiển thị nhầm 'Đã lên lịch' cho bài lỗi chưa đăng nhập, kèm tùy chọn tự xóa & nút 1-click 'Xóa quá giờ' cho các bài hẹn giờ đã qua thời gian thực hiện tại."
+  "release_notes": "Nâng cấp toàn diện Tunew v1.9.52: (1) Tách 2 pha tự động — Canh Kênh render xong LUÔN tự xếp thẳng vào Hàng đợi ngay (không bị chặn bởi 4 điều kiện tự đăng), còn tự mở trình duyệt lên lịch Meta vẫn áp chặt đủ 4 điều kiện; (2) Kho nội dung 2 chiều Facebook — hiện tức thì ngay khi lên lịch xong (cả Bulk), hỗ trợ đồng bộ FULL cả Via Chrome System & ShardBrowser (Đã lên lịch / Đã đăng / Bản nháp + tự cuộn phân trang), thêm Xóa thật trên Facebook (Graph API + Business Suite xác minh xóa xong mới xóa khỏi Tunew, kèm tùy chọn chỉ gỡ cục bộ); (3) Giao diện Precision Terminal (Sáng & Tối, Be Vietnam Pro + JetBrains Mono, kẻ cột 1px sắc nét, giữ nguyên 100% vị trí & nhãn cũ)."
 }
