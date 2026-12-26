@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.48",
+  "version": "1.9.49",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Bổ sung leo thang tự động khi lặp lỗi tab_đóng sau khi nạp video MP4 (tắt GPU + tắt giải mã video phần cứng --disable-accelerated-video-decode/encode → cửa sổ thu nhỏ an toàn), kèm cơ chế tự ghi nhớ chế độ an toàn toàn máy (_HOST_BROWSER_GUARD) để các Via còn lại khởi chạy thẳng ở chế độ ổn định ngay từ lần đầu không lặp lại lỗi."
+  "release_notes": "Vá tận gốc lỗi Trình duyệt sập OOM (0xE0000008) và đứt kết nối CDP (mất_kết_nối_CDP, chrome_vẫn_sống) khi tải video lớn 15-60 phút lên Meta dù RAM còn trống 19-22 GB: giới hạn cứng Network.enable của Patchright CDP (maxPostDataSize=64KB, maxTotalBufferSize=16MB) để ngăn Chromium tự nhân 6 lần dữ liệu nhị phân thành chuỗi JSON hàng trăm MB - nhiều GB gây tràn maxPayload 256MB và tràn bộ nhớ 0xE0000008, đồng thời bọc tự động payload nhị phân >512KB của XHR/fetch sang Blob không copy."
 }
