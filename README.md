@@ -9,13 +9,13 @@
   <em>Kho này chỉ chứa gói cài đặt &amp; manifest cập nhật, không chứa mã nguồn hay dữ liệu tài khoản.</em>
 </p>
 
-## Tải nhanh 1-click (`v1.9.49`)
+## Tải nhanh 1-click (`v1.9.51`)
 
-- **Tải trực tiếp `Tunew.exe` (luôn là bản mới nhất)**: https://github.com/heyy001-le/tunew-updates/releases/latest/download/Tunew.exe (`137.73 MB` — cửa sổ Windows gốc WebView2 + nhúng sẵn FFmpeg + Silero VAD AI offline + curl_cffi HTTP/2 Turbo + ShardBrowser Antidetect + Extension 1-Click, mở chạy ngay không cần cài đặt).
-- **Gói đầy đủ kèm hướng dẫn & Extension (`Tunew-v1.9.49-NoiBo.zip`)**: https://github.com/heyy001-le/tunew-updates/releases/download/v1.9.49/Tunew-v1.9.49-NoiBo.zip (`139.01 MB`).
+- **Tải trực tiếp `Tunew.exe` (luôn là bản mới nhất)**: https://github.com/heyy001-le/tunew-updates/releases/latest/download/Tunew.exe (`137.74 MB` — cửa sổ Windows gốc WebView2 + nhúng sẵn FFmpeg + Silero VAD AI offline + curl_cffi HTTP/2 Turbo + ShardBrowser Antidetect + Extension 1-Click, mở chạy ngay không cần cài đặt).
+- **Gói đầy đủ kèm hướng dẫn & Extension (`Tunew-v1.9.51-NoiBo.zip`)**: https://github.com/heyy001-le/tunew-updates/releases/download/v1.9.51/Tunew-v1.9.51-NoiBo.zip (`139.01 MB`).
 - **Trang Releases**: https://github.com/heyy001-le/tunew-updates/releases/latest
 
-> **Lưu ý:** Máy đang dùng `v1.9.16` → `v1.9.48` sẽ tự hiện banner cập nhật 1-click ngay khi có bản `v1.9.49`. Máy còn ở `v1.9.1` → `v1.9.15` vui lòng tải đè `Tunew.exe` 1 lần duy nhất.
+> **Lưu ý:** Máy đang dùng `v1.9.16` → `v1.9.50` sẽ tự hiện banner cập nhật 1-click ngay khi có bản `v1.9.51`. Máy còn ở `v1.9.1` → `v1.9.15` vui lòng tải đè `Tunew.exe` 1 lần duy nhất.
 
 ## Tự động cập nhật 1-click
 - Ứng dụng tự kiểm tra bản mới ngầm và hiện thanh thông báo phía trên cùng trong lúc bạn vẫn làm việc bình thường (không làm gián đoạn tác vụ đang chạy).
@@ -23,6 +23,6 @@
 
 ## Kiểm tra toàn vẹn (SHA-256)
 ```text
-Tunew.exe                 ec58044f0072ed85520d848004f7765ea5f86cd66ffa846bc3cee4c619ef953f
-Tunew-v1.9.49-NoiBo.zip    b7f24d9c5e468230b7214fe1e09cfb0f752cee3586dfda9035049deda9e03ace
+Tunew.exe                 f5aa56265c77b966db8bbebfad3399985c96c162c59e2a784175af2ee96f62df
+Tunew-v1.9.51-NoiBo.zip    f98e990943fade5a689603dd5c5a56f76d7c9fef4f02e2df7fd376aa54812ae8
 ```
