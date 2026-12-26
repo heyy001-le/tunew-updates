@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.47",
+  "version": "1.9.48",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Vá triệt để lỗi Trình duyệt đóng đột ngột (chrome_thoát / TargetClosedError) dù RAM còn dư: tuần tự hóa khởi động ShardBrowser để không kẹt cổng CDP khi chạy nhiều luồng, bỏ qua WinINET system proxy khi dò CDP, cơ chế tự hồi phục 3 tầng (tự nối lại CDP -> tự mở lại tắt GPU/WebGPU -> tự hạ sang cửa sổ thu nhỏ an toàn nếu máy bật ẩn trình duyệt bị lỗi headless), tự định tuyến video dài (>20 phút / >350MB) sang tải từng bài kèm giãn Watchdog/Upload động, ngăn tranh khóa SingletonLock với cửa sổ mở tay, và tinh chỉnh bộ xếp lịch Autopilot không để bài quá giờ ăn hạn mức slot hôm nay."
+  "release_notes": "Bổ sung leo thang tự động khi lặp lỗi tab_đóng sau khi nạp video MP4 (tắt GPU + tắt giải mã video phần cứng --disable-accelerated-video-decode/encode → cửa sổ thu nhỏ an toàn), kèm cơ chế tự ghi nhớ chế độ an toàn toàn máy (_HOST_BROWSER_GUARD) để các Via còn lại khởi chạy thẳng ở chế độ ổn định ngay từ lần đầu không lặp lại lỗi."
 }
