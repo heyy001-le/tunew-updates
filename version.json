@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.42",
+  "version": "1.9.43",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Gọn nhãn nút Tự chạy trong Tự động lên lịch: khi đang bật Lên lịch ngay sau khi render (Realtime) chỉ hiển thị gọn '● Tự chạy' (không còn nối thêm '· 06:30' gây hiểu nhầm chờ đến giờ, vẫn hiển thị giờ quét dự phòng khi rê chuột; chỉ hiện '● Tự chạy · HH:MM' khi dùng chế độ Chờ theo giờ)."
+  "release_notes": "Vá tận gốc 6 nguyên nhân khiến 22 kịch bản Realtime không tự lên lịch sau khi Canh Kênh render xong: (1) sửa lỗi nghiêm trọng ChannelMonitorEngine.__init__ bị cắt đôi bởi _fire_video_ready (từng gọi _recover_interrupted_jobs phá hàng đợi render mỗi khi xong 1 video) + bắn Realtime cả cho kênh Chỉ tải, (2) không để 1 Via mở thủ công hoặc quét ngầm chặn toàn bộ 22 kịch bản tự bơm lịch Meta, (3) không phạt cooldown tới 16 giờ do lỗi đóng Chromium cục bộ TargetClosedError (trần ≤5 phút + tự mở khóa 1 lần cho các Via bị phạt từ v1.9.41), (4) bổ sung lưới vét Realtime tự động mỗi 90s (tự bắt luôn các video đã render hôm nay ngay khi mở v1.9.43) + rút gom Realtime 15s / trần cứng 45s + ghi log lỗi đầy đủ, (5) mở khóa SHA-256 trong ap_posted_ledger cho bài lỗi + đọc archived_done & output_dir từng kênh, và (6) đổi mặc định lọc độ dài sang 0 (không giới hạn), thêm sửa nhanh độ dài hàng loạt & hiện gọn '⚡ Ngay sau render'."
 }
