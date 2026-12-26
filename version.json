@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.44",
+  "version": "1.9.45",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Ưu tiên tuyệt đối video mới render trong ngày (từ 00:00) và tách riêng video tồn chưa đăng từ hôm qua sang kho Dư cũ: (1) khi chạy Realtime ngay sau render, chỉ lấy video mới hôm nay để giữ nguyên các khung giờ vàng còn lại cho video sắp render tiếp trong ngày (không để tồn cũ hôm qua chiếm chỗ), (2) khi quét cuối ngày hoặc bấm Chạy ngay, luôn lấy hết video Mới hôm nay trước rồi mới bù phần thiếu từ Dư cũ theo thứ tự cũ trước, và (3) gắn nhãn rõ 'Mới hôm nay' / 'Dư cũ' trong bảng xem trước 7 ngày & nhật ký."
+  "release_notes": "Gỡ bỏ toàn bộ ràng buộc IP/Proxy/WebRTC/Chống spam rườm rà trong Cài đặt — để Via chạy tự do theo đúng IP/Proxy riêng của từng Via: (1) bỏ hẳn WebRTC, Bắt buộc proxy, Chặn trùng IP song song, Ép múi giờ IP, Chặn DNS, Làm nóng Via, Hạn mức Via/Page, Lặp text & Giờ nghỉ khỏi giao diện Cài đặt, (2) tinh gọn mục An toàn cơ bản chỉ giữ lại 4 ô cần thiết (Nghỉ bài min/max, Ngắt sau N lỗi, RAM trống tối thiểu) + Health Check/Pre-flight, và (3) tự động mở khóa 1 lần toàn bộ ràng buộc cũ trên các máy nâng cấp từ bản trước."
 }
