@@ -1,8 +1,8 @@
 {
   "app_name": "Tunew",
-  "version": "1.9.49",
+  "version": "1.9.51",
   "github_repo": "heyy001-le/tunew-updates",
   "channel": "stable",
   "auto_update": true,
-  "release_notes": "Vá tận gốc lỗi Trình duyệt sập OOM (0xE0000008) và đứt kết nối CDP (mất_kết_nối_CDP, chrome_vẫn_sống) khi tải video lớn 15-60 phút lên Meta dù RAM còn trống 19-22 GB: giới hạn cứng Network.enable của Patchright CDP (maxPostDataSize=64KB, maxTotalBufferSize=16MB) để ngăn Chromium tự nhân 6 lần dữ liệu nhị phân thành chuỗi JSON hàng trăm MB - nhiều GB gây tràn maxPayload 256MB và tràn bộ nhớ 0xE0000008, đồng thời bọc tự động payload nhị phân >512KB của XHR/fetch sang Blob không copy."
+  "release_notes": "Tách biệt rạch ròi Via đã đăng nhập đang hoạt động (chấm xanh) vs Via chưa đăng nhập / hết phiên (chấm cam + nhãn 'Chưa login' + bộ lọc riêng ở cả Quản lý Via và Auto Đăng), vá lỗi check Cookie nhận nhầm trang '<title>Lỗi</title>' thành Live xanh, tự nạp lại Cookie mới nhất 1 lần khi trình duyệt bị đăng xuất, sửa Kho nội dung không còn hiển thị nhầm 'Đã lên lịch' cho bài lỗi chưa đăng nhập, kèm tùy chọn tự xóa & nút 1-click 'Xóa quá giờ' cho các bài hẹn giờ đã qua thời gian thực hiện tại."
 }
