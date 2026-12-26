@@ -9,13 +9,13 @@
   <em>Kho này chỉ chứa gói cài đặt &amp; manifest cập nhật, không chứa mã nguồn hay dữ liệu tài khoản.</em>
 </p>
 
-## Tải nhanh 1-click (`v1.9.45`)
+## Tải nhanh 1-click (`v1.9.46`)
 
 - **Tải trực tiếp `Tunew.exe` (luôn là bản mới nhất)**: https://github.com/heyy001-le/tunew-updates/releases/latest/download/Tunew.exe (`137.72 MB` — cửa sổ Windows gốc WebView2 + nhúng sẵn FFmpeg + Silero VAD AI offline + curl_cffi HTTP/2 Turbo + ShardBrowser Antidetect + Extension 1-Click, mở chạy ngay không cần cài đặt).
-- **Gói đầy đủ kèm hướng dẫn & Extension (`Tunew-v1.9.45-NoiBo.zip`)**: https://github.com/heyy001-le/tunew-updates/releases/download/v1.9.45/Tunew-v1.9.45-NoiBo.zip (`138.99 MB`).
+- **Gói đầy đủ kèm hướng dẫn & Extension (`Tunew-v1.9.46-NoiBo.zip`)**: https://github.com/heyy001-le/tunew-updates/releases/download/v1.9.46/Tunew-v1.9.46-NoiBo.zip (`138.99 MB`).
 - **Trang Releases**: https://github.com/heyy001-le/tunew-updates/releases/latest
 
-> **Lưu ý:** Máy đang dùng `v1.9.16` → `v1.9.44` sẽ tự hiện banner cập nhật 1-click ngay khi có bản `v1.9.45`. Máy còn ở `v1.9.1` → `v1.9.15` vui lòng tải đè `Tunew.exe` 1 lần duy nhất.
+> **Lưu ý:** Máy đang dùng `v1.9.16` → `v1.9.45` sẽ tự hiện banner cập nhật 1-click ngay khi có bản `v1.9.46`. Máy còn ở `v1.9.1` → `v1.9.15` vui lòng tải đè `Tunew.exe` 1 lần duy nhất.
 
 ## Tự động cập nhật 1-click
 - Ứng dụng tự kiểm tra bản mới ngầm và hiện thanh thông báo phía trên cùng trong lúc bạn vẫn làm việc bình thường (không làm gián đoạn tác vụ đang chạy).
@@ -23,6 +23,6 @@
 
 ## Kiểm tra toàn vẹn (SHA-256)
 ```text
-Tunew.exe                 2b1adb465b121d1d1652ba36449bd1bd19f0ac6d8802f0187e3e822943904d06
-Tunew-v1.9.45-NoiBo.zip    99e64a887629ffb21387afc6a282f60aafb6a78f9d65ce46e394274acb511105
+Tunew.exe                 e7ab2cb646cd2644269120bb38edbdbfcfa62f523dd2186dd4653db475baabfb
+Tunew-v1.9.46-NoiBo.zip    3dbe05b8a886ba4c566ce11169d10b150287c6737c37057093cb1e8463380c2b
 ```
